@@ -48,6 +48,12 @@ a{color:inherit;text-decoration:none}
 }
 .nav-menu button:hover{color:var(--text);border-color:var(--line)}
 .nav-menu button.active{color:var(--white);background:var(--main);border-color:var(--main)}
+.nav-menu a.home-link{
+  background:transparent;border:1px solid transparent;color:var(--dim);
+  padding:7px 13px;border-radius:6px;cursor:pointer;font-size:14px;
+  font-family:inherit;transition:all var(--trans);white-space:nowrap;
+}
+.nav-menu a.home-link:hover{color:var(--gold);border-color:var(--line)}
 .nav-tools{display:flex;gap:8px;align-items:center}
 .icon-btn{
   width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
@@ -164,6 +170,7 @@ footer{text-align:center;color:var(--dim);font-size:12px;padding:30px 0;border-t
       <li><button data-view="fav">我的收藏</button></li>
       <li><button data-view="tags">标签云</button></li>
       <li><button data-view="about">关于</button></li>
+      <li><a href="./index.html" class="home-link">← 首页</a></li>
     </ul>
     <div class="nav-tools">
       <div class="search-box"><span>🔍</span><input id="search" type="text" placeholder="搜索文章…"></div>
